@@ -132,3 +132,5 @@ Comparing the roles of the interface, abstract class, and trait:
 Exportable (Interface): Defines the public contract (export() and getFileExtension()) that external consumers like saveReport() depend on, independent of internal implementation details.
 ReportExporter (Abstract Class): Holds shared state ($title, $date), enforces the invariant export() algorithm, and provides shared footer formatting while leaving format-specific steps abstract for subclasses.
 Timestampable (Trait):Provides horizontal code reuse by supplying the stamp() helper method to ReportExporter without consuming single-inheritance limits.
+AI usage
+I used Google Gemini to explain conceptual answers and errors during the coding section
